@@ -1,0 +1,4 @@
+# Use the server's CUDA-enabled torch environment; do not replace it with a CPU wheel.
+torch>=2.0
+numpy>=1.23
+matplotlib>=3.6

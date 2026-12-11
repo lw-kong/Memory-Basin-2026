@@ -1,0 +1,38 @@
+{
+  "source_model": "v5_p6a_b/model.py",
+  "unchanged": [
+    {
+      "file": "model.py",
+      "sha256": "a1b2c55bdf2403f8388114268a4356e25601e764fd0ada528210f1133e197dc7"
+    },
+    {
+      "file": "data.py",
+      "sha256": "8de45f80e6064ec5fd4edb7939154b936e380c8761ca7319d7821eaea8528863"
+    },
+    {
+      "file": "p6a_data.npz",
+      "sha256": "212d9c3ad0f01b54f3af30faeaeb1d1ebb46c62db095d8bea8156f6a679d637b"
+    },
+    {
+      "file": "p6a_source.json",
+      "sha256": "3f0b44653f4702621e288c4472955e380127b87714c8b142074536b6d9c8cf13"
+    }
+  ],
+  "adapted": {
+    "protocol.py": "v5_p6a_b: separated clean targets/noisy input, optional TF scoring",
+    "run_test.py": "v5_p6a_b: v7 checkpoint and separate long diagnostics",
+    "plot_results.py": "v5_p6a_b: titles/file prefix and tight save bounds to preserve labels",
+    "run_train.py": "v6_deltanet: operational checkpoint/resume scaffold adapted to original LT",
+    "runtime.py": "v6_deltanet: stage-specific curriculum ETA and progress snapshots",
+    "launch.py": "v6_deltanet: one hyperparameter condition per GPU, common seed"
+  },
+  "new": [
+    "config.py",
+    "centers.py",
+    "diagnostics.py",
+    "check.py"
+  ],
+  "classifier": "classify function copied unchanged from v5_p6a_b_basin/core.py",
+  "direction_source": "v5_p6a_b_basin/inputs/p6ab_s18473/planes.npz; directions array only",
+  "direction_array_sha256": "8782368b1158321178fb35bd4f95971ab8f3da0d7c4d3bf4eb63f3b9cd31036a"
+}
